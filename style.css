@@ -1,0 +1,199 @@
+:root {
+    --primary-green: #2ECC71;
+    --dark-green: #065F46;
+    --text-dark: #333;
+    --text-light: #fff;
+    --background-light: #F9FAFB;
+    --border-color: #E5E7EB;
+    --blue-button: #3498db;
+    --black-bin-color: #222;
+    --green-bin-color: #16A34A;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: "Inter", sans-serif;
+    color: var(--text-dark);
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+h1, h2, h3 {
+    line-height: 1.2;
+    font-weight: 700;
+}
+
+h1 { font-size: 4rem; }
+h2 { font-size: 1.5rem; }
+h3 { font-size: 1.3rem; color: #555; }
+
+a {
+    text-decoration: none;
+    color: var(--text-light);
+}
+
+ul { list-style: none; }
+
+.main-header {
+    background-color: var(--primary-green);
+    color: var(--text-light);
+    padding: 1rem 0;
+}
+
+.main-header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    font-size: 1.5rem;
+    font-weight: 700;
+}
+
+.logo img { height: 30px; margin-right: 10px; }
+
+.main-header nav ul { display: flex; align-items: center; gap: 20px; }
+.nav-button {
+    border: 1px solid var(--text-light);
+    padding: 8px 15px;
+    border-radius: 5px;
+    transition: background-color 0.3s, color 0.3s;
+}
+.nav-button:hover { background-color: var(--text-light); color: var(--primary-green); }
+
+.hero {
+    background-color: var(--primary-green);
+    color: var(--text-light);
+    text-align: center;
+    padding: 6rem 0;
+}
+
+.search {
+    display: flex;
+    justify-content: center;
+}
+.search-button {
+    background-color: var( --primary-green);
+    color: var(--text-light);
+    border: none;
+    border-radius: 20px;
+    padding: 1rem 2rem;
+    font-size: 1.2rem;
+    cursor: pointer;
+    margin-top: 2rem;
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    transition: background-color 0.3s;
+}
+
+.search-button:hover { background-color: #044230; }
+
+
+.recycling-info { padding: 4rem 0; text-align: center; }
+.recycling-info .container {
+    display: flex;
+    justify-content: space-around;
+    gap: 30px;
+}
+
+.maps-section { padding: 2rem 0; }
+.maps-section h2 { text-align: center; margin-bottom: 2rem; }
+#map {
+    width: 100%;
+    height: 450px;
+    background-color: var(--border-color);
+    border-radius: 10px;
+}
+
+.more-info { padding: 4rem 0; }
+.more-info .container {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+.info-content { flex: 2; }
+.info-icon { flex: 1; text-align: center; }
+.info-icon svg {
+    width: 120px;
+    height: 120px;
+    color: var(--text-dark);
+}
+.more-points-button {
+    background-color: var(--blue-button);
+    color: var(--text-light);
+    border: none;
+    padding: 1rem 2rem;
+    border-radius: 30px;
+    font-size: 1.1rem;
+    cursor: pointer;
+    margin-bottom: 2rem;
+    transition: background-color 0.3s;
+    justify-content: center;
+}
+.more-points-button:hover { background-color: #2563EB; }
+
+.info-content ul li {
+    margin-bottom: 1rem;
+    padding-left: 20px;
+    position: relative;
+}
+.info-content ul li::before {
+    content: '•';
+    position: absolute;
+    left: 0;
+    color: var(--primary-green);
+    font-size: 1.5rem;
+    line-height: 1;
+}
+
+.main-footer {
+    background-color: var(--background-light);
+    border-top: 1px solid var(--border-color);
+    padding: 2rem 0;
+    color: #666;
+}
+.main-footer .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.main-footer .logo { color: var(--text-dark); }
+.footer-card {
+    display: flex;
+    margin: 12px 0 ;
+}
+.footer-card img {
+    margin-right: 10px;
+}
+.footer-links { 
+    text-align: right; 
+}
+
+@media (max-width: 768px) {
+    h1 { font-size: 2.2rem; }
+    
+    .main-header .container,
+    .recycling-info .container,
+    .more-info .container,
+    .main-footer .container {
+        flex-direction: column;
+        gap: 20px;
+        text-align: center;
+    }
+    
+    .footer-links { text-align: center; }
+}

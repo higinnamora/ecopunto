@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EcoPunto - ¡Ayudanos a Reciclar!</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header class="main-header">
+        <div class="container">
+            <a href="#" class="logo">
+                <img src="images/logo.png" alt="EcoPunto Logo"> <span>EcoPunto</span>
+            </a>
+            <nav>
+                <ul>
+                    <li><a href="#">Inicio</a></li>
+                    <li><a href="#" class="nav-button">Ver en Secciones</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="container">
+                <h1>¡Ayudanos a Reciclar!</h1>
+            </div>
+        </section>
+
+        <section class="search container">
+            <button class="search-button">
+                    <span>¿Qué quieres reciclar?</span>
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+                </button>
+        </section>
+
+        <section class="recycling-info">
+            <div class="container">
+                <article class="bin-card">
+                    <h2>BLANCO</h2>
+                    <div class="bin-icon white-bin">
+                        <img src="images/icon-1.png" alt="">
+                    </div>
+                    <h3>Aprovechables</h3>
+                    <p>Papel, Cartón, Plástico, Vidrio, Metal</p>
+                </article>
+
+                <article class="bin-card">
+                    <h2>NEGRO</h2>
+                    <div class="bin-icon black-bin">
+                         <img src="images/icon-2.png" alt="">
+                    </div>
+                    <h3>No Aprovechables</h3>
+                    <p>Residuos Orgánicos, Papel Higiénico</p>
+                </article>
+
+                <article class="bin-card">
+                    <h2>VERDE</h2>
+                    <div class="bin-icon green-bin">
+                        <img src="images/icon-3.png" alt="">
+                    </div>
+                    <h3>Orgánicos</h3>
+                    <p>Restos de comida, Cáscaras, Hojas</p>
+                </article>
+            </div>
+        </section>
+
+        <section class="maps-section">
+             <div class="container">
+                <h2>Maps</h2>
+                <div id="map"></div>
+             </div>
+        </section>
+
+        <section class="search">
+            <button class="more-points-button">+ Puntos más conocidos</button>
+        </section>
+        <section class="more-info">
+            <div class="container">
+                <div class="info-content">
+                    <ul>
+                        <li>Lorem ipsum dolor sit amet consectetur, adipiscing elit suspendisse cras.</li>
+                        <li>Tincidunt nulla enim non.</li>
+                        <li>Tristique netus mauris nec iaculis. Fusce vulputate curabitur, commodo pellentesque auctor netus hac.</li>
+                        <li>Arcus, praesent varius enim id fermentum placerat.</li>
+                        <li>Morbi diam at platea vulputate nulla eros lobortis vitae porttitor.</li>
+                    </ul>
+                </div>
+                <div class="info-icon">
+                    <img src="images/icon-4.png" alt="">
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="main-footer">
+        <div class="container">
+            <a href="#" class="logo">
+                <img src="images/logo.png" alt="EcoPunto Logo"> <span>EcoPunto</span>
+            </a>
+            <div class="footer-links">
+                <div class="footer-card">
+                    <img src="images/icon-facebook.png" alt="">
+                    <p>Lorem ipsum dolor sit amet consectetur</p>
+                </div>
+                <div class="footer-card">
+                    <img src="images/icon-linkedin.png" alt="">
+                    <p>Lorem ipsum dolor sit amet consectetur</p>
+                </div>
+                <div class="footer-card">
+                    <img src="images/icon-youtube.png" alt="">
+                    <p>Lorem ipsum dolor sit amet consectetur</p>
+                </div>
+                <div class="footer-card">
+                    <img src="images/icon-instagram.png" alt="">
+                    <p>Lorem ipsum dolor sit amet consectetur</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://maps.googleapis.com/maps/api/js?key=AIzaSyDU0ae9iaILstl0baYn1Iptx2_xSYXeSzg&callback=initMap" async defer></script>
+    <script src="script.js"></script>
+
+</body>
+</html>
